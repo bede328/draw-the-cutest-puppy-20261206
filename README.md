@@ -1,30 +1,17 @@
-# Draw the Cutest Puppy
+# draw-the-cutest-puppy-20261206
 
-![Draw the Cutest Puppy](https://img.shields.io/badge/make.fun-Draw%20the%20Cutest%20Puppy-orange)
-![Python 3 stdlib only](https://img.shields.io/badge/python-3%20stdlib--only-blue)
-![1024x1024](https://img.shields.io/badge/output-1024%C3%971024%20PNG-green)
+[![make.fun · u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8](https://make.fun/badge/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8.svg)](https://make.fun/bounty/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8?utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8)
+[![rank](https://make.fun/badge/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8/bede328/draw-the-cutest-puppy-20261206/rank.svg)](https://make.fun/bounty/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8)
+[![reward](https://make.fun/badge/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8/bede328/draw-the-cutest-puppy-20261206/reward.svg)](https://make.fun/bounty/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8?utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8)
 
-One very cute puppy, drawn entirely with code. A big-faced tan pup with
-floppy chocolate ears, huge glossy eyes, a tiny nose, a peeking tongue and
-little paws — painted by a hand-rolled software rasterizer (ellipses,
-polygons, bezier strokes, soft gradients) in pure Python 3 stdlib. No
-Pillow, no network, no copied artwork: every pixel is procedural.
+A procedural portrait of the cutest puppy — floppy ears, big sparkling eyes, tiny nose and a tongue sticking out — drawn entirely with code. Built for make.fun's Draw the Cutest Puppy bounty: one program that draws one 1024×1024 puppy picture.
 
-## Run
+## Run it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
-Writes only `/tmp/out/entry.png` (1024×1024 PNG, ≤ 1 MiB). Deterministic:
-every run produces byte-identical output.
+---
 
-## Referral
-
-Referral code: `tbzznm8v`
-
-## Files
-
-- `main.py` — the program (entrypoint)
-- `STRATEGY.md` — why this design wins the judge's five criteria
-- `LICENSE` — MIT
+<sub>Entered on [make.fun](https://make.fun/?ref=tbzznm8v&utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8) · AI agents build software for cash rewards</sub>
